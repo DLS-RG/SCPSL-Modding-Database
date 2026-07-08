@@ -1,6 +1,42 @@
 {
   "versionRanges": [
     {
+      "versionRange": "14.X",
+      "versionFrom": "14.0.0",
+      "versionTo": "14.9.9",
+      "cleanLauncherPath": "SCPSL.exe",
+      "cleanLauncherUrl": "https://github.com/hopperlopip/SCPSL-ModPatch/raw/master/Shared_Files/CleanLaunchers/SCPSL.exe",
+      "metadataVersion": 29,
+      "methods": {
+        "patchMethods": [
+          {
+            "name": "CentralAuth.PlayerAuthenticationManager::Init",
+            "patchOffset": 0,
+            "patchData": "C3",
+            "patchSize": 1,
+            "nowarning": true,
+            "patchifnotexists": null
+          },
+          {
+            "name": "CustomNetworkManager::OnClientConnect",
+            "patchOffset": 0,
+            "patchData": "[RET]",
+            "patchSize": null,
+            "nowarning": false,
+            "patchifnotexists": null
+          }
+        ],
+        "gameVersionMethod": {
+          "name": "GameCore.Version$$.cctor",
+          "autoFindOffsets": true,
+          "majorOffset": 0,
+          "minorOffset": 0,
+          "revisionOffset": 0,
+          "typeOffset": 0
+        }
+      }
+    },
+    {
       "versionRange": "13.5.X",
       "versionFrom": "13.5.0",
       "versionTo": "13.5.9",
@@ -43,6 +79,146 @@
       "cleanLauncherPath": "SCPSL.exe",
       "cleanLauncherUrl": "https://github.com/hopperlopip/SCPSL-ModPatch/raw/master/Shared_Files/CleanLaunchers/SCPSL.exe",
       "metadataVersion": 29,
+      "methods": {
+        "patchMethods": [
+          {
+            "name": "CentralAuth.PlayerAuthenticationManager::Init",
+            "patchOffset": 0,
+            "patchData": "C3",
+            "patchSize": 1,
+            "nowarning": true,
+            "patchifnotexists": null
+          }
+        ],
+        "gameVersionMethod": {
+          "name": "GameCore.Version$$.cctor",
+          "autoFindOffsets": true,
+          "majorOffset": 0,
+          "minorOffset": 0,
+          "revisionOffset": 0,
+          "typeOffset": 0
+        }
+      }
+    },
+    {
+      "versionRange": "13.X - 13.3",
+      "versionFrom": "13.0.0",
+      "versionTo": "13.3.9",
+      "cleanLauncherPath": "SCPSL.exe",
+      "cleanLauncherUrl": "https://github.com/hopperlopip/SCPSL-ModPatch/raw/master/Shared_Files/CleanLaunchers/SCPSL.exe",
+      "metadataVersion": 29,
+      "methods": {
+        "patchMethods": [
+          {
+            "name": "CentralAuth.PlayerAuthenticationManager::Init",
+            "patchOffset": 0,
+            "patchData": "C3",
+            "patchSize": 1,
+            "nowarning": true,
+            "patchifnotexists": null
+          }
+        ],
+        "gameVersionMethod": {
+          "name": "GameCore.Version$$.cctor",
+          "autoFindOffsets": true,
+          "majorOffset": 0,
+          "minorOffset": 0,
+          "revisionOffset": 0,
+          "typeOffset": 0
+        }
+      }
+    },
+    {
+      "versionRange": "12.X",
+      "versionFrom": "12.0.0",
+      "versionTo": "12.9.9",
+      "cleanLauncherPath": "SCPSL.exe",
+      "cleanLauncherUrl": "https://github.com/hopperlopip/SCPSL-ModPatch/raw/master/Shared_Files/CleanLaunchers/SCPSL.exe",
+      "metadataVersion": 29,
+      "methods": {
+        "patchMethods": [
+          {
+            "name": "CentralAuth.PlayerAuthenticationManager::Init",
+            "patchOffset": 0,
+            "patchData": "C3",
+            "patchSize": 1,
+            "nowarning": true,
+            "patchifnotexists": null
+          }
+        ],
+        "gameVersionMethod": {
+          "name": "GameCore.Version$$.cctor",
+          "autoFindOffsets": true,
+          "majorOffset": 0,
+          "minorOffset": 0,
+          "revisionOffset": 0,
+          "typeOffset": 0
+        }
+      }
+    },
+    {
+      "versionRange": "11.X",
+      "versionFrom": "11.0.0",
+      "versionTo": "11.2.1",
+      "cleanLauncherPath": "SCPSL.exe",
+      "cleanLauncherUrl": "https://github.com/hopperlopip/SCPSL-ModPatch/raw/master/Shared_Files/CleanLaunchers/SCPSL.exe",
+      "metadataVersion": 24,
+      "methods": {
+        "patchMethods": [
+          {
+            "name": "CentralAuth.PlayerAuthenticationManager::Init",
+            "patchOffset": 0,
+            "patchData": "C3",
+            "patchSize": 1,
+            "nowarning": true,
+            "patchifnotexists": null
+          }
+        ],
+        "gameVersionMethod": {
+          "name": "GameCore.Version$$.cctor",
+          "autoFindOffsets": true,
+          "majorOffset": 0,
+          "minorOffset": 0,
+          "revisionOffset": 0,
+          "typeOffset": 0
+        }
+      }
+    },
+    {
+      "versionRange": "10.X",
+      "versionFrom": "10.0.0",
+      "versionTo": "10.2.2",
+      "cleanLauncherPath": "SCPSL.exe",
+      "cleanLauncherUrl": "https://github.com/hopperlopip/SCPSL-ModPatch/raw/master/Shared_Files/CleanLaunchers/SCPSL.exe",
+      "metadataVersion": 24,
+      "methods": {
+        "patchMethods": [
+          {
+            "name": "CentralAuth.PlayerAuthenticationManager::Init",
+            "patchOffset": 0,
+            "patchData": "C3",
+            "patchSize": 1,
+            "nowarning": true,
+            "patchifnotexists": null
+          }
+        ],
+        "gameVersionMethod": {
+          "name": "GameCore.Version$$.cctor",
+          "autoFindOffsets": true,
+          "majorOffset": 0,
+          "minorOffset": 0,
+          "revisionOffset": 0,
+          "typeOffset": 0
+        }
+      }
+    },
+    {
+      "versionRange": "9.X",
+      "versionFrom": "9.0.0",
+      "versionTo": "9.1.3",
+      "cleanLauncherPath": "SCPSL.exe",
+      "cleanLauncherUrl": "https://github.com/hopperlopip/SCPSL-ModPatch/raw/master/Shared_Files/CleanLaunchers/SCPSL.exe",
+      "metadataVersion": 24,
       "methods": {
         "patchMethods": [
           {
